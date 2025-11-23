@@ -1,0 +1,16 @@
+D:\Kuliah\PBO\tugas-besar-pbo\obj\Debug\net8.0-windows\tugas_besar_pbo.QuizForm.resources
+D:\Kuliah\PBO\tugas-besar-pbo\obj\Debug\net8.0-windows\tugas-besar-pbo.csproj.GenerateResource.cache
+D:\Kuliah\PBO\tugas-besar-pbo\obj\Debug\net8.0-windows\tugas-besar-pbo.GeneratedMSBuildEditorConfig.editorconfig
+D:\Kuliah\PBO\tugas-besar-pbo\obj\Debug\net8.0-windows\tugas-besar-pbo.AssemblyInfoInputs.cache
+D:\Kuliah\PBO\tugas-besar-pbo\obj\Debug\net8.0-windows\tugas-besar-pbo.AssemblyInfo.cs
+D:\Kuliah\PBO\tugas-besar-pbo\obj\Debug\net8.0-windows\tugas-besar-pbo.csproj.CoreCompileInputs.cache
+D:\Kuliah\PBO\tugas-besar-pbo\bin\Debug\net8.0-windows\tugas-besar-pbo.exe
+D:\Kuliah\PBO\tugas-besar-pbo\bin\Debug\net8.0-windows\tugas-besar-pbo.deps.json
+D:\Kuliah\PBO\tugas-besar-pbo\bin\Debug\net8.0-windows\tugas-besar-pbo.runtimeconfig.json
+D:\Kuliah\PBO\tugas-besar-pbo\bin\Debug\net8.0-windows\tugas-besar-pbo.dll
+D:\Kuliah\PBO\tugas-besar-pbo\bin\Debug\net8.0-windows\tugas-besar-pbo.pdb
+D:\Kuliah\PBO\tugas-besar-pbo\obj\Debug\net8.0-windows\tugas-besar-pbo.dll
+D:\Kuliah\PBO\tugas-besar-pbo\obj\Debug\net8.0-windows\refint\tugas-besar-pbo.dll
+D:\Kuliah\PBO\tugas-besar-pbo\obj\Debug\net8.0-windows\tugas-besar-pbo.pdb
+D:\Kuliah\PBO\tugas-besar-pbo\obj\Debug\net8.0-windows\tugas-besar-pbo.genruntimeconfig.cache
+D:\Kuliah\PBO\tugas-besar-pbo\obj\Debug\net8.0-windows\ref\tugas-besar-pbo.dll

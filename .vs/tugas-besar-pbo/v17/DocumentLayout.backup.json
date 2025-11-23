@@ -1,0 +1,118 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Kuliah\\PBO\\tugas-besar-pbo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{89A473F2-03FE-47F7-AFD6-171DE81A36FD}|tugas-besar-pbo.csproj|d:\\kuliah\\pbo\\tugas-besar-pbo\\quizform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{89A473F2-03FE-47F7-AFD6-171DE81A36FD}|tugas-besar-pbo.csproj|solutionrelative:quizform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89A473F2-03FE-47F7-AFD6-171DE81A36FD}|tugas-besar-pbo.csproj|d:\\kuliah\\pbo\\tugas-besar-pbo\\quizform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89A473F2-03FE-47F7-AFD6-171DE81A36FD}|tugas-besar-pbo.csproj|solutionrelative:quizform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89A473F2-03FE-47F7-AFD6-171DE81A36FD}|tugas-besar-pbo.csproj|d:\\kuliah\\pbo\\tugas-besar-pbo\\quizform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89A473F2-03FE-47F7-AFD6-171DE81A36FD}|tugas-besar-pbo.csproj|solutionrelative:quizform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89A473F2-03FE-47F7-AFD6-171DE81A36FD}|tugas-besar-pbo.csproj|d:\\kuliah\\pbo\\tugas-besar-pbo\\domain\\quiz.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89A473F2-03FE-47F7-AFD6-171DE81A36FD}|tugas-besar-pbo.csproj|solutionrelative:domain\\quiz.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89A473F2-03FE-47F7-AFD6-171DE81A36FD}|tugas-besar-pbo.csproj|d:\\kuliah\\pbo\\tugas-besar-pbo\\domain\\question.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89A473F2-03FE-47F7-AFD6-171DE81A36FD}|tugas-besar-pbo.csproj|solutionrelative:domain\\question.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89A473F2-03FE-47F7-AFD6-171DE81A36FD}|tugas-besar-pbo.csproj|d:\\kuliah\\pbo\\tugas-besar-pbo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89A473F2-03FE-47F7-AFD6-171DE81A36FD}|tugas-besar-pbo.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Question.cs",
+              "DocumentMoniker": "D:\\Kuliah\\PBO\\tugas-besar-pbo\\Domain\\Question.cs",
+              "RelativeDocumentMoniker": "Domain\\Question.cs",
+              "ToolTip": "D:\\Kuliah\\PBO\\tugas-besar-pbo\\Domain\\Question.cs",
+              "RelativeToolTip": "Domain\\Question.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAUwBYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T13:07:53.688Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Quiz.cs",
+              "DocumentMoniker": "D:\\Kuliah\\PBO\\tugas-besar-pbo\\Domain\\Quiz.cs",
+              "RelativeDocumentMoniker": "Domain\\Quiz.cs",
+              "ToolTip": "D:\\Kuliah\\PBO\\tugas-besar-pbo\\Domain\\Quiz.cs",
+              "RelativeToolTip": "Domain\\Quiz.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAswBIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T13:07:50.929Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "QuizForm.Designer.cs",
+              "DocumentMoniker": "D:\\Kuliah\\PBO\\tugas-besar-pbo\\QuizForm.Designer.cs",
+              "RelativeDocumentMoniker": "QuizForm.Designer.cs",
+              "ToolTip": "D:\\Kuliah\\PBO\\tugas-besar-pbo\\QuizForm.Designer.cs",
+              "RelativeToolTip": "QuizForm.Designer.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAqwAcAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T13:00:09.626Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "QuizForm.cs",
+              "DocumentMoniker": "D:\\Kuliah\\PBO\\tugas-besar-pbo\\QuizForm.cs",
+              "RelativeDocumentMoniker": "QuizForm.cs",
+              "ToolTip": "D:\\Kuliah\\PBO\\tugas-besar-pbo\\QuizForm.cs",
+              "RelativeToolTip": "QuizForm.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAADgvysAAABYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T12:59:39.266Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Kuliah\\PBO\\tugas-besar-pbo\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\Kuliah\\PBO\\tugas-besar-pbo\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T12:57:49.144Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "QuizForm.cs [Design]",
+              "DocumentMoniker": "D:\\Kuliah\\PBO\\tugas-besar-pbo\\QuizForm.cs",
+              "RelativeDocumentMoniker": "QuizForm.cs",
+              "ToolTip": "D:\\Kuliah\\PBO\\tugas-besar-pbo\\QuizForm.cs [Design]",
+              "RelativeToolTip": "QuizForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T12:30:26.842Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
